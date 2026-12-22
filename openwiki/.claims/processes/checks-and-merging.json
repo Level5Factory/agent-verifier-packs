@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3b217f6fedee6cd6136f9fbe92d3d6b8bfc4de9cdd0af3f8d281614fa9e75b16",
+  "claims": [
+    {
+      "id": "claim_6d2f996321e2433f9a4d7abf5483d8ab",
+      "statement": "The checks workflow runs on pull requests and on pushes to main, and calls the checks that this organization's repositories share.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/checks.yml#L1-L14",
+          "version": "repo-lines-v1:sha256:13d19e0973a2e50ecf125b4a89cde7081679d6bf836d4b81777ad771858f50d6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiNDQ3YjRmNWUwY2I5YTczZDYwYjE1NTA4ZjY0NGRjYzNkYmQ4ODQ2OWYzZThjMjNiNjRkZDM4YTY3ODQ3ZmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5NTllZmU2NDZkZTlmMDFmMjdhNGU4YTI5ZjFjZWFmMjE4NTlkMjdhZDczZmQwNzljNGE0MWM3NTM5NDY4YjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_146a3f6f520d484aba021fac8ec341db",
+      "statement": "Under `checks`, the workflow tells the shared one which job covers each of the six kinds build, types, tests, lint, secrets and security. It does not name docs there.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/review-and-merge.yml#L20-L28",
+          "version": "repo-lines-v1:sha256:cfbf96a775f18f2e9ca8c832d9b61d7fad02552073e33dedc1615cb21e91ae53:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2RiNDAzYzg2M2RkYmJjYjA3MGU1MjA2NWE4YjVmYmQ5ZDQ5OTA3ODVjZWYyOTRjM2M3MzA5Y2M1NjA3MWRiNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2M4OGZmNzg4NzQ4MmJlOTFhMjFkYmMyYjQzMjQ3YTk5ZTAzYjcxYTAyNTFjZjRlNzAxM2U4Y2Y0YWE5YTljZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzBhMWUyYmUxMjdiZTRkNmE3NTdiZjFkNDM2NDUwNTliZWQ4N2Q3OTVkZWI4NmIyZTYwMGZiNzdhZjRhMzQyYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2Y0NjkwYWVlNTI2NGFjMDFkNDg0YTVmZjNlY2VlYjA1ODdiZDE4YzhlNTEzYjk3NDJiNWNjYzA1NDIyN2Y1OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_385dc48a5335447287c1bfcf673ab0e9",
+      "statement": "The review and merge workflow calls the organization's shared one, and passes it the secrets CLAUDE_CODE_OAUTH_TOKEN and ANTHROPIC_API_KEY.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/review-and-merge.yml#L20-L31",
+          "version": "repo-lines-v1:sha256:490181094e34cdef8b54698bc5f6191e60b1b0727db35c5efdff8b35c1e7f02f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkYjQwM2M4NjNkZGJiY2IwNzBlNTIwNjVhOGI1ZmJkOWQ0OTkwNzg1Y2VmMjk0YzNjNzMwOWNjNTYwNzFkYjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwZjdmNmY3MWRiZjk3ZDkzZjc3NDM0NmUxZWY2MmM1ZjUzMGRhOTA2YjMzZmE5NzIwNDU0MWM5MjhiZDc0MGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcwYTFlMmJlMTI3YmU0ZDZhNzU3YmYxZDQzNjQ1MDU5YmVkODdkNzk1ZGViODZiMmU2MDBmYjc3YWY0YTM0MmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_47de496e37ed4dc3ba70471f4d366aa2",
+      "statement": "A pull request is reviewed once it is no longer a draft, and a person merges large changes, changes to workflows and to rules for agents, and pull requests from forks.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L9-L9",
+          "version": "repo-lines-v1:sha256:776593450819d5c49febdfdc53da0e1afdcdad4b24aae4b4e31249d505b5443e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzc2NTkzNDUwODE5ZDVjNDlmZWJkZmRjNTNkYTBlMWFmZGNkYWQ0YjI0YWFlNGI0ZTMxMjQ5ZDUwNWI1NDQzZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzc2NTkzNDUwODE5ZDVjNDlmZWJkZmRjNTNkYTBlMWFmZGNkYWQ0YjI0YWFlNGI0ZTMxMjQ5ZDUwNWI1NDQzZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzU5MTJiMDQxNTBjZDVjMmJhZTliYTRhNmEwNTZkNmQ2N2U4MGJkMTE1YWIyM2U0N2ZhZWQ3ZWIzMGNlMTY1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGIxZWEwNzQyM2NmMjkwZWY1YzRiYTFlNDg5YWYxMzFjNzBlYmEwNzk4MGVjMzEwZGMxYTA4YjlhOTg1NTIxMCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T13:35:36.848Z"
+  }
+}

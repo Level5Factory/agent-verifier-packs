@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:00e705e1cfbd10aed7d249b4eb2e290a817f4201a705f456229dfbc59131a90b",
+  "claims": [
+    {
+      "id": "claim_9a9ee3c5de5c46bca590abb75de1af9a",
+      "statement": "The repository is for packs of checks for agent-verifier, and it holds no packs yet.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L3-L3",
+          "version": "repo-lines-v1:sha256:0d530a18e1603140d3a80cdb5d504052c58a1caefd1305629611362a4b575430:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ1MzBhMThlMTYwMzE0MGQzYTgwY2RiNWQ1MDQwNTJjNThhMWNhZWZkMTMwNTYyOTYxMTM2MmE0YjU3NTQzMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ1MzBhMThlMTYwMzE0MGQzYTgwY2RiNWQ1MDQwNTJjNThhMWNhZWZkMTMwNTYyOTYxMTM2MmE0YjU3NTQzMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjg2YTkzY2M3YzNmMTkwZjliYTAyNTJjNTA2NmE1MTllODgyMmQwOGYzOGI3YWZiZWY4NDE4N2ViZmMzY2Y5ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmFhOWVkOWQwODU5OWQ0MzI2MWFjYzc1ZWI5MGRkYmY4ZWNmYWI2ODAxMGY2OTQ4YmIyY2ZkYTYxYTM0MTBjMCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T13:35:36.848Z"
+  }
+}

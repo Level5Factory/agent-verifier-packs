@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/processes/checks-and-merging.md": {
+      "pageVersion": "sha256:3b217f6fedee6cd6136f9fbe92d3d6b8bfc4de9cdd0af3f8d281614fa9e75b16",
+      "completedBy": "coding-agent",
+      "completedRunId": "1c81e0fd-d724-4df8-83f9-fa7b935b451c",
+      "gitHead": "a85e8aac0f397c1a6a8a1ec92092aa23bff2398a",
+      "sourceFingerprint": "sha256:201ff05fc5d06ca52d5689edd6e87c8f7faba3d4e48d9f1d07a909b072bcd7ba"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:00e705e1cfbd10aed7d249b4eb2e290a817f4201a705f456229dfbc59131a90b",
+      "completedBy": "coding-agent",
+      "completedRunId": "1c81e0fd-d724-4df8-83f9-fa7b935b451c",
+      "gitHead": "a85e8aac0f397c1a6a8a1ec92092aa23bff2398a",
+      "sourceFingerprint": "sha256:201ff05fc5d06ca52d5689edd6e87c8f7faba3d4e48d9f1d07a909b072bcd7ba"
+    }
+  }
+}
