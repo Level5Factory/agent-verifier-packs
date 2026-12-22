@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:9f3405c8416c409b870371994c0dbf065a68123d1b116abb2780ad1bc9f96458",
+  "claims": [
+    {
+      "id": "claim_4d2b5e9d484e40a68589d16b2780a23d",
+      "statement": "The repository is for packs of checks for agent-verifier, and it holds no packs yet.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L3-L3",
+          "version": "repo-lines-v1:sha256:0d530a18e1603140d3a80cdb5d504052c58a1caefd1305629611362a4b575430:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ1MzBhMThlMTYwMzE0MGQzYTgwY2RiNWQ1MDQwNTJjNThhMWNhZWZkMTMwNTYyOTYxMTM2MmE0YjU3NTQzMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ1MzBhMThlMTYwMzE0MGQzYTgwY2RiNWQ1MDQwNTJjNThhMWNhZWZkMTMwNTYyOTYxMTM2MmE0YjU3NTQzMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjg2YTkzY2M3YzNmMTkwZjliYTAyNTJjNTA2NmE1MTllODgyMmQwOGYzOGI3YWZiZWY4NDE4N2ViZmMzY2Y5ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmM2ZDU0YWZmOGFlZDg5Mjc0MWVlNzJiMWMwYTFmM2VjM2E1Y2E3NzJlMGEzZGE4ZTgyZGU0YjA3YzkzMWUyMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_af8b10d54f56459d883359072e2bad74",
+      "statement": "The repository is licensed under Apache-2.0 or MIT at the user's option, and contributions are dual licensed.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L9-L11",
+          "version": "repo-lines-v1:sha256:11cfa9029448cb1fa9ecacce132d2ca4bc4c288d8d8417b4e31eebde7ddf8b65:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGVkZWZlOTdhZmMzODhjN2ZhZjBmMjdhZGI1NjFhNGU3ODEzM2U4YzkxOTYxOTYwMzYxNjlkZjMyMzEzZWQ0YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTg3MzJiNjYwNzdkMzI2MzFmMTYwZmM4YzI2NzQwNmM4MzBlZTJkMjI3ZDFlODFhNTI5YWEzOTYwNGUyZjAxZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGIxZWEwNzQyM2NmMjkwZWY1YzRiYTFlNDg5YWYxMzFjNzBlYmEwNzk4MGVjMzEwZGMxYTA4YjlhOTg1NTIxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T12:14:57.775Z"
+  }
+}

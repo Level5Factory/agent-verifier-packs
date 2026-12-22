@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3ef4da5b7bda0c19733559ca7134209fd47110a5bce49d5409908250f255a4fe",
+  "claims": [
+    {
+      "id": "claim_bc0c38449676411fa6669a92ce91cb5b",
+      "statement": "The checks workflow runs on pull requests and on pushes to main, and calls the checks that this organization's repositories share.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/checks.yml#L1-L14",
+          "version": "repo-lines-v1:sha256:13d19e0973a2e50ecf125b4a89cde7081679d6bf836d4b81777ad771858f50d6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiNDQ3YjRmNWUwY2I5YTczZDYwYjE1NTA4ZjY0NGRjYzNkYmQ4ODQ2OWYzZThjMjNiNjRkZDM4YTY3ODQ3ZmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5NTllZmU2NDZkZTlmMDFmMjdhNGU4YTI5ZjFjZWFmMjE4NTlkMjdhZDczZmQwNzljNGE0MWM3NTM5NDY4YjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6ed99a9d9753466cb886dade0ab7e7c8",
+      "statement": "The review and merge workflow calls the shared one, which reviews each pull request and merges it once the review and all checks pass.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/review-and-merge.yml#L1-L22",
+          "version": "repo-lines-v1:sha256:a4989e12f1da086d7d1f3357871cd99f873aa3f78aeddb578da259b76a1a836a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwYjA1M2MxMjI5MWFjMzk4NTZkZGFiMmQ0ZDhlZDc0YTJkYjVmYTJmMDg1YTFiYTMzMzk5ZTA0NmMyODNjNWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmOWFmMDgyNWFhMGQ0ZjVjZDYyN2RhN2RhNTk1NjkzNzkxZTEyYTA5YjA2ZDg1NzA1Y2M4Y2U2MTE4ZTNlYWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJhZDI0NWYxZGZkZTkxNTQ2MGM4M2FjNDAzZDI4MWMwODI5OGJkZmZiZTFmNTQ1ODEzYzRlMGIzZDVkNGRhOGUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d394440400cb4d868755d5fd1fa77c8d",
+      "statement": "The merge waits for six kinds of check: build, types, tests, lint, secrets and security.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/review-and-merge.yml#L23-L29",
+          "version": "repo-lines-v1:sha256:a71c52e09bb81e716697cd71d00f7b49caa1c0c56c022edd5ecbf0b6d59cd328:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWE4YzM1NWZjODljNGQwMWZlYzYyMmMxM2I1NDEyM2E4OGJlMjViM2VkZTI1MzM5NGNhY2I3Y2I4ZDYxZWJhNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGIzZDRiNjU3NWUwMTgwMGY4MDJhZmJmMDA1YTRkNDE1N2Q0OTU0NTZiNWI1ZmFkNTAzM2JiODBiZDFkOGM4YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzVlYjZlZjRiY2VhNGQ2NTE4MTMyZDI5MzU5MjU5YWEzMGEyNmUzMWVlYzM3YmM2ZmVmNWNlYjgyZjZkZWE4OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDRhMWE0MmE2NDIxODU0NGQ0NmIyNmQwYjcyNjk4MzdiZGI2OWZlYjRkMzEwN2E5MzgzZjM1YTQ4MmZlZTJiYyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T12:14:57.775Z"
+  }
+}
