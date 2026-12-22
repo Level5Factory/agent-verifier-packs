@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:aadb14c0a773fb034fcae8f19cd6c8795ad3b2dd02ab624490469baa815e9dd6",
+  "pageVersion": "sha256:ef8fccfab707077b93e0c1bae699af12ba7fbeeabd5fcc8e061a708cfbc32c15",
   "claims": [
     {
-      "id": "claim_79792d8d01d44857b0d0f1662a273ece",
+      "id": "claim_d8e3f7ad4e1a470cb9cf0f52b4a81c20",
       "statement": "The checks workflow runs on pull requests and on pushes to main, and calls the checks that this organization's repositories share.",
       "evidence": [
         {
@@ -13,8 +13,8 @@
       ]
     },
     {
-      "id": "claim_7358387518c042e28f4c1e854b9d34a4",
-      "statement": "The merge waits for the six shared jobs build, types, tests, lint, secrets and security.",
+      "id": "claim_0b5addf6401b416c89bec827fafdf7d7",
+      "statement": "The merge names the shared jobs build, types, tests, lint, secrets and security as the ones that must have passed.",
       "evidence": [
         {
           "resource": "repo://.github/workflows/review-and-merge.yml#L20-L28",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "claim_036cc42bddc24f62a9b6945f44c05e7f",
+      "id": "claim_25384c6b4cae4a69b084c91411bfa83e",
       "statement": "The review and merge workflow calls the organization's shared one, and passes it the secrets CLAUDE_CODE_OAUTH_TOKEN and ANTHROPIC_API_KEY.",
       "evidence": [
         {
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "id": "claim_0792cc10ba444b5288ecfbeefc4a2add",
+      "id": "claim_ad291a8826b64098a332feff4e1b863d",
       "statement": "A pull request is reviewed once it is no longer a draft, and a person merges large changes, changes to workflows and to rules for agents, and pull requests from forks.",
       "evidence": [
         {
@@ -45,6 +45,6 @@
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-22T12:39:56.200Z"
+    "at": "2026-12-22T13:27:30.664Z"
   }
 }

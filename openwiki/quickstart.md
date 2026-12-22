@@ -4,19 +4,17 @@ id: quickstart
 title: Quickstart
 description: What agent-verifier-packs is for, what it holds today, and where to go for each task.
 tags: [quickstart, overview, packs]
-provenance:
-  source: synthesis
 links:
   - rel: depends-on
     to: level5factory-agent-verifier/concepts-design
     note: What a pack is.
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T12:39:56.200Z
+    at: 2026-12-22T13:27:30.664Z
 sources:
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
-generated: { by: "claude-code", at: "2026-12-22T12:39:56.200Z" }
+generated: { by: "coding-agent", at: "2026-12-22T13:27:30.664Z" }
 ---
 
 # Quickstart
@@ -37,5 +35,5 @@ A pack needs the verifier to run it. [agent-verifier's quickstart](https://githu
 | --- | --- |
 | Learn what a pack, a suite and a rule are | [The design in short](https://github.com/Level5Factory/agent-verifier/blob/main/openwiki/concepts/design.md), in agent-verifier's wiki |
 | Add a pack | [Work package V14](https://github.com/Level5Factory/agent-verifier/issues/14) of agent-verifier, which brings the interface for packs, a template and a guide for their authors |
-| Open a pull request here | [Checks and merging](operations/checks-and-merging.md) |
+| Open a pull request here | [Checks and merging](processes/checks-and-merging.md) |
 | Update this wiki | [How this wiki is written](INSTRUCTIONS.md) |
