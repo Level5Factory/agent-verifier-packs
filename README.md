@@ -2,7 +2,11 @@
 
 Packs of checks for [agent-verifier](https://github.com/Level5Factory/agent-verifier). There are no packs here yet.
 
-The wiki says what a pack is and how to change this repository: [`openwiki/quickstart.md`](openwiki/quickstart.md).
+For a short way in, start with the wiki: [`openwiki/quickstart.md`](openwiki/quickstart.md).
+
+## Contributing
+
+Each change comes as a pull request. Checks of the build, types, tests, style, secrets and security run on it. Once it is no longer a draft, Claude reviews it, and it merges by itself when the review and every check pass. A person merges large changes, changes to workflows and to rules for agents, and pull requests from forks.
 
 ## Licence
 
