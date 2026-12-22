@@ -2,7 +2,7 @@
 # Specification: https://github.com/DavidROliverBA/ai-xf-format
 ai-xf: "0.6"
 name: agent-verifier-packs
-# Other wikis link here by this name, so it never changes.
-namespace: agent-verifier-packs
+# Other wikis link here by this namespace, so it never changes.
+namespace: level5factory-agent-verifier-packs
 description: What the repository for agent-verifier packs holds, and how to change it. Use it before you add or look for a pack.
 conformance: 2

@@ -7,7 +7,7 @@ license: MIT OR Apache-2.0
 
 # Files
 
-- [Quickstart](quickstart.md) - What agent-verifier-packs is for, what it holds today, and where to read about packs.
+- [Quickstart](quickstart.md) - What agent-verifier-packs is for, what it holds today, and where to go for each task.
 
 # Directories
 
