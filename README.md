@@ -6,7 +6,7 @@ For a short way in, start with the wiki: [`openwiki/quickstart.md`](openwiki/qui
 
 ## Contributing
 
-Each change comes as a pull request. Checks of the build, types, tests, style, secrets and security run on it. Once it is no longer a draft, Claude reviews it, and it merges by itself when the review and every check pass. A person merges large changes, changes to workflows and to rules for agents, and pull requests from forks.
+Each change comes as a pull request. Checks of the build, types, tests, style, secrets, security and documentation run on it. Once it is no longer a draft, Claude reviews it, and it merges by itself when the review and every check pass. A person merges large changes, changes to workflows and to rules for agents, and pull requests from forks.
 
 ## Licence
 

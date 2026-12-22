@@ -10,16 +10,16 @@ links:
     note: What a pack is.
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T13:27:30.664Z
+    at: 2026-12-22T13:35:36.848Z
 sources:
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
-generated: { by: "coding-agent", at: "2026-12-22T13:27:30.664Z" }
+generated: { by: "coding-agent", at: "2026-12-22T13:35:36.848Z" }
 ---
 
 # Quickstart
 
-This repository is for packs of checks for [agent-verifier](https://github.com/Level5Factory/agent-verifier), which checks what an AI agent says and does. A pack is a check that runs only when a project's configuration names it.
+This repository is for packs for [agent-verifier](https://github.com/Level5Factory/agent-verifier), which checks what an AI agent says and does. A pack is one check or several that run only when a project's configuration names them.
 
 ## What exists today
 

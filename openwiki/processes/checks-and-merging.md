@@ -6,7 +6,7 @@ description: Which checks run on a pull request, and what has to pass before it 
 tags: [ci, pull-requests, contributing]
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T13:27:30.664Z
+    at: 2026-12-22T13:35:36.848Z
 sources:
   - id: openwiki-source-cd9ba4e69e55e460553a85cc
     resource: repo://.github/workflows/checks.yml
@@ -14,7 +14,7 @@ sources:
     resource: repo://.github/workflows/review-and-merge.yml
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
-generated: { by: "coding-agent", at: "2026-12-22T13:27:30.664Z" }
+generated: { by: "coding-agent", at: "2026-12-22T13:35:36.848Z" }
 ---
 
 # Checks and merging
@@ -29,9 +29,11 @@ The first pack needs a test from the start, because `checks / tests` fails on co
 
 `.github/workflows/review-and-merge.yml` runs beside it. It does nothing while the pull request is a draft. Once it is marked ready:
 
-1. The job `call / review` waits for all the jobs above. If any of them fails, Claude does not review the change, and `call / review` fails too.
+1. The job `call / review` waits for every check on the commit. If one fails, Claude does not review the change, and `call / review` fails too.
 2. If they pass, Claude reviews the change.
 3. If the review approves, `call / merge` merges the change, unless it is one that a person merges.
+
+The file lists some of the jobs under `checks:`, and `checks / docs` is not one of them. It has to pass all the same, because the workflow waits for [every check on the commit](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/review-and-merge.md#know-before-you-rely-on-it).
 
 **A pull request has not merged?** If Claude asked for changes, they are in its review on the pull request. Otherwise open the run of `call / review` first, and then the one of `call / merge`. The summary or the log of the job that stopped it says why.
 

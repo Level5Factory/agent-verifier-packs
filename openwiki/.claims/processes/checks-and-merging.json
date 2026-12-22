@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:ef8fccfab707077b93e0c1bae699af12ba7fbeeabd5fcc8e061a708cfbc32c15",
+  "pageVersion": "sha256:3b217f6fedee6cd6136f9fbe92d3d6b8bfc4de9cdd0af3f8d281614fa9e75b16",
   "claims": [
     {
-      "id": "claim_d8e3f7ad4e1a470cb9cf0f52b4a81c20",
+      "id": "claim_6d2f996321e2433f9a4d7abf5483d8ab",
       "statement": "The checks workflow runs on pull requests and on pushes to main, and calls the checks that this organization's repositories share.",
       "evidence": [
         {
@@ -13,8 +13,8 @@
       ]
     },
     {
-      "id": "claim_0b5addf6401b416c89bec827fafdf7d7",
-      "statement": "The merge names the shared jobs build, types, tests, lint, secrets and security as the ones that must have passed.",
+      "id": "claim_146a3f6f520d484aba021fac8ec341db",
+      "statement": "Under `checks`, the workflow tells the shared one which job covers each of the six kinds build, types, tests, lint, secrets and security. It does not name docs there.",
       "evidence": [
         {
           "resource": "repo://.github/workflows/review-and-merge.yml#L20-L28",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "claim_25384c6b4cae4a69b084c91411bfa83e",
+      "id": "claim_385dc48a5335447287c1bfcf673ab0e9",
       "statement": "The review and merge workflow calls the organization's shared one, and passes it the secrets CLAUDE_CODE_OAUTH_TOKEN and ANTHROPIC_API_KEY.",
       "evidence": [
         {
@@ -33,18 +33,18 @@
       ]
     },
     {
-      "id": "claim_ad291a8826b64098a332feff4e1b863d",
+      "id": "claim_47de496e37ed4dc3ba70471f4d366aa2",
       "statement": "A pull request is reviewed once it is no longer a draft, and a person merges large changes, changes to workflows and to rules for agents, and pull requests from forks.",
       "evidence": [
         {
           "resource": "repo://README.md#L9-L9",
-          "version": "repo-lines-v1:sha256:341a0ad20d7bfab25857a690815e26a6321bf7bd5ca3d208e15be58e9cdeb6b6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQxYTBhZDIwZDdiZmFiMjU4NTdhNjkwODE1ZTI2YTYzMjFiZjdiZDVjYTNkMjA4ZTE1YmU1OGU5Y2RlYjZiNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQxYTBhZDIwZDdiZmFiMjU4NTdhNjkwODE1ZTI2YTYzMjFiZjdiZDVjYTNkMjA4ZTE1YmU1OGU5Y2RlYjZiNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzU5MTJiMDQxNTBjZDVjMmJhZTliYTRhNmEwNTZkNmQ2N2U4MGJkMTE1YWIyM2U0N2ZhZWQ3ZWIzMGNlMTY1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGIxZWEwNzQyM2NmMjkwZWY1YzRiYTFlNDg5YWYxMzFjNzBlYmEwNzk4MGVjMzEwZGMxYTA4YjlhOTg1NTIxMCJ9"
+          "version": "repo-lines-v1:sha256:776593450819d5c49febdfdc53da0e1afdcdad4b24aae4b4e31249d505b5443e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzc2NTkzNDUwODE5ZDVjNDlmZWJkZmRjNTNkYTBlMWFmZGNkYWQ0YjI0YWFlNGI0ZTMxMjQ5ZDUwNWI1NDQzZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzc2NTkzNDUwODE5ZDVjNDlmZWJkZmRjNTNkYTBlMWFmZGNkYWQ0YjI0YWFlNGI0ZTMxMjQ5ZDUwNWI1NDQzZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzU5MTJiMDQxNTBjZDVjMmJhZTliYTRhNmEwNTZkNmQ2N2U4MGJkMTE1YWIyM2U0N2ZhZWQ3ZWIzMGNlMTY1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGIxZWEwNzQyM2NmMjkwZWY1YzRiYTFlNDg5YWYxMzFjNzBlYmEwNzk4MGVjMzEwZGMxYTA4YjlhOTg1NTIxMCJ9"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-22T13:27:30.664Z"
+    "at": "2026-12-22T13:35:36.848Z"
   }
 }

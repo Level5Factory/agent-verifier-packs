@@ -1,3 +1,8 @@
+# agent-verifier-packs: the rules for agents and contributors working here
+
+- **Changes.** [The README](README.md#contributing) says how a change gets in.
+- **The wiki.** The agent that finishes a piece of work updates [`openwiki/`](openwiki/quickstart.md) as [`openwiki/INSTRUCTIONS.md`](openwiki/INSTRUCTIONS.md) says, and never starts it afresh. OpenWiki's own section below is about using the wiki.
+
 <!-- OPENWIKI:START -->
 
 ## OpenWiki
