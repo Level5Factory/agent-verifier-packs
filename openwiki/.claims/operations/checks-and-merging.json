@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:7b0530e7d48e33ab51ad19d4a4e4c33001949de6440f810f0b609755841d4c38",
+  "pageVersion": "sha256:aadb14c0a773fb034fcae8f19cd6c8795ad3b2dd02ab624490469baa815e9dd6",
   "claims": [
     {
-      "id": "claim_90d0603c1a9f4f65854ac56641a22f28",
+      "id": "claim_79792d8d01d44857b0d0f1662a273ece",
       "statement": "The checks workflow runs on pull requests and on pushes to main, and calls the checks that this organization's repositories share.",
       "evidence": [
         {
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "id": "claim_fe111772eb70459d8255a4d59f222615",
+      "id": "claim_7358387518c042e28f4c1e854b9d34a4",
       "statement": "The merge waits for the six shared jobs build, types, tests, lint, secrets and security.",
       "evidence": [
         {
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "claim_667c02fa1e7b4c5a8dc8fe0b0f540096",
+      "id": "claim_036cc42bddc24f62a9b6945f44c05e7f",
       "statement": "The review and merge workflow calls the organization's shared one, and passes it the secrets CLAUDE_CODE_OAUTH_TOKEN and ANTHROPIC_API_KEY.",
       "evidence": [
         {
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "id": "claim_67c32dedcc3f4c79a426c827b923cfac",
+      "id": "claim_0792cc10ba444b5288ecfbeefc4a2add",
       "statement": "A pull request is reviewed once it is no longer a draft, and a person merges large changes, changes to workflows and to rules for agents, and pull requests from forks.",
       "evidence": [
         {
@@ -45,6 +45,6 @@
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-22T12:38:03.227Z"
+    "at": "2026-12-22T12:39:56.200Z"
   }
 }

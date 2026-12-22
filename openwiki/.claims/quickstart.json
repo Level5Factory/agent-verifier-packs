@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:0cf1f7a2ba9efad80526b08ac883f84ad4eb9fda3602cacc1dff9a728b1fcd06",
+  "pageVersion": "sha256:4d610693602116c59a2757a97ba8397b3cb53160e108f932f9bae6baaa1f621b",
   "claims": [
     {
-      "id": "claim_60179777a2f247e2a9ff6c29796a1da3",
+      "id": "claim_fe480734cf0d4532947b495eef78eadc",
       "statement": "The repository is for packs of checks for agent-verifier, and it holds no packs yet.",
       "evidence": [
         {
@@ -15,6 +15,6 @@
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-22T12:38:03.227Z"
+    "at": "2026-12-22T12:39:56.200Z"
   }
 }

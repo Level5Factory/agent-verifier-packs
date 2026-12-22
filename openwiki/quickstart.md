@@ -12,11 +12,11 @@ links:
     note: What a pack is.
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T12:38:03.227Z
+    at: 2026-12-22T12:39:56.200Z
 sources:
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
-generated: { by: "claude-code", at: "2026-12-22T12:38:03.227Z" }
+generated: { by: "claude-code", at: "2026-12-22T12:39:56.200Z" }
 ---
 
 # Quickstart

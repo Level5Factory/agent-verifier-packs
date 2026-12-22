@@ -8,7 +8,7 @@ provenance:
   source: synthesis
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T12:38:03.227Z
+    at: 2026-12-22T12:39:56.200Z
 sources:
   - id: openwiki-source-cd9ba4e69e55e460553a85cc
     resource: repo://.github/workflows/checks.yml
@@ -16,7 +16,7 @@ sources:
     resource: repo://.github/workflows/review-and-merge.yml
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
-generated: { by: "claude-code", at: "2026-12-22T12:38:03.227Z" }
+generated: { by: "claude-code", at: "2026-12-22T12:39:56.200Z" }
 ---
 
 # Checks and merging
@@ -25,7 +25,7 @@ This page describes what is in use today. The [README](https://github.com/Level5
 
 ## What runs on GitHub
 
-`.github/workflows/checks.yml` runs on every pull request, and when a person pushes or merges to `main`. It has six jobs: `checks / build`, `checks / types`, `checks / tests`, `checks / lint`, `checks / secrets` and `checks / security`. They come from a workflow that Level5Factory's repositories share. [The guide to the checks](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/checks.md) says what each one runs.
+`.github/workflows/checks.yml` runs on every pull request, and when a person pushes or merges to `main`. Six of its jobs have to pass: `checks / build`, `checks / types`, `checks / tests`, `checks / lint`, `checks / secrets` and `checks / security`. They come from a workflow that Level5Factory's repositories share. [The guide to the checks](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/checks.md) says what each one runs.
 
 The first pack needs a test from the start, because `checks / tests` fails on code without one.
 
