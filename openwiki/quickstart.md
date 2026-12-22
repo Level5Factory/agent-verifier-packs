@@ -10,11 +10,11 @@ links:
     note: What a pack is.
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T13:35:36.848Z
+    at: 2026-12-22T14:05:00.474Z
 sources:
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
-generated: { by: "coding-agent", at: "2026-12-22T13:35:36.848Z" }
+generated: { by: "coding-agent", at: "2026-12-22T14:05:00.474Z" }
 ---
 
 # Quickstart
@@ -34,6 +34,6 @@ A pack needs the verifier to run it. [agent-verifier's quickstart](https://githu
 | Task | Start here |
 | --- | --- |
 | Learn what a pack, a suite and a rule are | [The design in short](https://github.com/Level5Factory/agent-verifier/blob/main/openwiki/concepts/design.md), in agent-verifier's wiki |
-| Add a pack | [Work package V14](https://github.com/Level5Factory/agent-verifier/issues/14) of agent-verifier, which brings the interface for packs, a template and a guide for their authors |
+| Add a pack | [The guide to packs](https://github.com/Level5Factory/agent-verifier/blob/main/docs/PACKS.md#2-write-a-pack) and [its template](https://github.com/Level5Factory/agent-verifier/tree/main/templates/pack), in agent-verifier. The interface for packs may still change |
 | Open a pull request here | [Checks and merging](processes/checks-and-merging.md) |
 | Update this wiki | [How this wiki is written](INSTRUCTIONS.md) |

@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "pages": {
     "/openwiki/processes/checks-and-merging.md": {
+      "gitHead": "a85e8aac0f397c1a6a8a1ec92092aa23bff2398a",
+      "sourceFingerprint": "sha256:201ff05fc5d06ca52d5689edd6e87c8f7faba3d4e48d9f1d07a909b072bcd7ba",
       "pageVersion": "sha256:3b217f6fedee6cd6136f9fbe92d3d6b8bfc4de9cdd0af3f8d281614fa9e75b16",
       "completedBy": "coding-agent",
-      "completedRunId": "1c81e0fd-d724-4df8-83f9-fa7b935b451c",
-      "gitHead": "a85e8aac0f397c1a6a8a1ec92092aa23bff2398a",
-      "sourceFingerprint": "sha256:201ff05fc5d06ca52d5689edd6e87c8f7faba3d4e48d9f1d07a909b072bcd7ba"
+      "completedRunId": "1c81e0fd-d724-4df8-83f9-fa7b935b451c"
     },
     "/openwiki/quickstart.md": {
-      "pageVersion": "sha256:00e705e1cfbd10aed7d249b4eb2e290a817f4201a705f456229dfbc59131a90b",
+      "pageVersion": "sha256:897b220b402465783790256b9c977988f71ddc5ea899bc246367b85f67eab07d",
       "completedBy": "coding-agent",
-      "completedRunId": "1c81e0fd-d724-4df8-83f9-fa7b935b451c",
-      "gitHead": "a85e8aac0f397c1a6a8a1ec92092aa23bff2398a",
-      "sourceFingerprint": "sha256:201ff05fc5d06ca52d5689edd6e87c8f7faba3d4e48d9f1d07a909b072bcd7ba"
+      "completedRunId": "cf20d90c-0fba-429e-be48-af420e8e6b05",
+      "gitHead": "d8af165ed1bc1b47bc5bc7fc0a1148cb1d261326",
+      "sourceFingerprint": "sha256:496db2fe8e4effd0d8c6369088785b92b6e41aa1dc2a9c4acc1eb1542b18b771"
     }
   }
 }
