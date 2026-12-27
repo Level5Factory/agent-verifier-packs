@@ -6,7 +6,7 @@ For a short way in, start with the wiki: [`openwiki/quickstart.md`](openwiki/qui
 
 ## Contributing
 
-Each change comes as a pull request. Checks of the build, types, tests, style, secrets, security and documentation run on it. Once it is no longer a draft, Claude reviews it, and it merges by itself when the review and every check pass. A person merges large changes, changes to workflows and to rules for agents, and pull requests from forks.
+Each change comes as a pull request. Checks of the build, types, tests, style, secrets, security and documentation run on it, and GitHub's code scanning. Once it is no longer a draft, Claude reviews it, and it merges by itself when the review and every check pass. No kind of file is left to a person, but GitHub can refuse the workflow a change to a workflow file, and [the wiki](openwiki/processes/checks-and-merging.md) says what to do then. A pull request from a fork waits for a person.
 
 ## Licence
 
